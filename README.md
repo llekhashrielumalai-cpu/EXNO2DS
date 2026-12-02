@@ -24,6 +24,32 @@ STEP 8: Use heatmap method of representation to show relationships between two v
 
 ## CODING AND OUTPUT
         <<INCLUDE YOUR CODING AND OUTPUT SCREENSHOTS>>
+```
+import pandas as pd
+df = pd.read_csv("titanic_dataset.csv")
+print(df.head(10))
+```
+<img width="390" height="399" alt="image" src="https://github.com/user-attachments/assets/7e79b644-7759-49cc-bea1-29de23ee7cd3" />
+```
+df.info()
+df.shape
+df.set_index("PassengerId",inplace=True)
+df.describe()
+```
+<img width="353" height="190" alt="image" src="https://github.com/user-attachments/assets/56d50994-e304-47e0-8f15-ed2f5963f515" />
+```
+df.isnull().sum()
+```
+<img width="105" height="141" alt="image" src="https://github.com/user-attachments/assets/3f874fdd-a9a9-46b1-85e1-39e2b22910bb" />
+```
+df.duplicated().sum()
+df.nunique()
+```
+<img width="102" height="145" alt="image" src="https://github.com/user-attachments/assets/222aba22-36e5-440a-9e5e-db6d51ab6ac5" />
+```
+df["Survived"].value_counts()
+```
+<img width="135" height="57" alt="image" src="https://github.com/user-attachments/assets/d744f953-06e5-4f81-8504-2ece9c0a8c1d" />
 
 # RESULT
         <<INCLUDE YOUR RESULT HERE>>
