@@ -31,6 +31,9 @@ print(df.head(10))
 ```
 <img width="390" height="399" alt="image" src="https://github.com/user-attachments/assets/7e79b644-7759-49cc-bea1-29de23ee7cd3" />
 ```
+
+
+
 df.info()
 df.shape
 df.set_index("PassengerId",inplace=True)
